@@ -22,13 +22,13 @@ boto==2.49.0 \
     --hash=sha256:147758d41ae7240dc989f0039f27da8ca0d53734be0eb869ef16e3adcfa462e8 \
     --hash=sha256:ea0d3b40a2d852767be77ca343b58a9e3a4b00d9db440efb8da74b4e58025e5a
     # via -r requirements.in
-boto3==1.44.9 \
-    --hash=sha256:aff889e8ca6f6006f0b5658b712941471d21e4675d6d48421974a20a5a17a918 \
-    --hash=sha256:da4199076833547445a7181e38e833f476808142df95084b2b46c8b2a107aa66
+boto3==1.44.15 \
+    --hash=sha256:1d8db9d5c4cd9a5efa7cf72ebf7652413dc2a84d46164a4e1a516618ed6fab40 \
+    --hash=sha256:578f6f3c6fa240ab822978e10824643407e18f5e8cd88d7dec0872fc37e9a5d9
     # via -r requirements.in
-botocore==1.44.9 \
-    --hash=sha256:1f783e0b31f0053f41f4239b7a7e2e73957f25cdc6b2f45d113f1b575a4db10b \
-    --hash=sha256:6966752d38514a8e457ea062ea171b2b320c55bad23c8ae4f74f88296e00890d
+botocore==1.44.15 \
+    --hash=sha256:60a9b482f0a4ba662fb9f33fd5ace3e59ef3ae6046fd6020250837554e3dbafa \
+    --hash=sha256:60fb3d91996cce855ef9c5ae9615151cd4c674f12fae33ccc7cfe72b36abcb3d
     # via
     #   boto3
     #   s3transfer
@@ -542,9 +542,9 @@ python-dateutil==2.9.0.post0 \
     #   arrow
     #   botocore
     #   croniter
-python-ipware==4.1.1 \
-    --hash=sha256:52eedd4cb7bb9e1bb6b9dd92db974e729fe54be22e1389703e21c60344b9f039 \
-    --hash=sha256:fd6102058e74c29112b4376f8abbae718852c95f8de6965801de88ca9780d22f
+python-ipware==5.0.1 \
+    --hash=sha256:7bfc43b90f81b2942cef586efc4491cbc5c4e8d8781e568a461e9e8342e7d683 \
+    --hash=sha256:fd063d38eb414b5c39d7c1a7d58d444ce51ac3c59c387fb1c17132944d8a6179
     # via django-ipware
 pytz==2026.6 \
     --hash=sha256:3b0fc2727707663d6e517936f444fd8a8b240f1fc32f4bf7ee03274245945284 \
@@ -641,9 +641,9 @@ s3transfer==0.19.3 \
     --hash=sha256:24eb7535804306355e31c952a90022bf5b2f9d760f9a11062c7493a217c08553 \
     --hash=sha256:8326acc3d056d7f7b8a37110c7d2aea41f67e83f6ae79cd3b5fbcca34c726406
     # via boto3
-sentry-sdk[django]==2.76.0 \
-    --hash=sha256:08115d93eab60ab6e49e2b867254aaa0babaca4dfa4d8fcf905c5d980e157041 \
-    --hash=sha256:1cd9a82a1610ce8f472efd3841542e3b957a26d5ffe83ddf48215bfd07c3833f
+sentry-sdk[django]==2.77.0 \
+    --hash=sha256:23ae3aa73b440ad45f335a7e10218df73dce1a951d6e2743da7a03ad1f173870 \
+    --hash=sha256:994e09dc433129323511c424c31f6f1a3c7ae2950c7b224d3cdea85d7b20d11e
     # via django-dbmi-client
 six==1.17.0 \
     --hash=sha256:4721f391ed90541fddacab5acf947aa0d3dc7d27b2e1e8eda2be8970586c3274 \
